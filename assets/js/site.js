@@ -151,7 +151,7 @@
       '<div class="preview-note">Vista previa del nuevo sitio. El sitio oficial sigue en clinicasoloriente.cl</div>' +
       '<div class="topbar"><div class="wrap">' +
         '<div class="topbar__info"><span class="topbar__addr">' + icon('pin') + esc(C.direccion) + '</span><span class="topbar__hours">' + icon('clock') + esc(C.horario) + '</span></div>' +
-        '<div class="topbar__info"><a href="tel:' + C.mesaCentralTel + '">' + icon('phone') + ' Mesa central ' + C.mesaCentral + '</a><a href="' + WA_MAIN + '"' + EXT + '>' + icon('whatsapp') + ' WhatsApp</a></div>' +
+        '<div class="topbar__info"><a class="topbar__res" href="#resultados" data-open="results">' + icon('file') + ' Resultados en línea</a><a href="tel:' + C.mesaCentralTel + '">' + icon('phone') + ' Mesa central ' + C.mesaCentral + '</a><a href="' + WA_MAIN + '"' + EXT + '>' + icon('whatsapp') + ' WhatsApp</a></div>' +
       '</div></div>' +
       '<header class="header"><div class="wrap">' +
         '<a class="brand" href="index.html" aria-label="Clínica Sol Oriente, inicio"><img src="img/brand/logo-color.png" alt="Clínica Sol Oriente" width="147" height="46"></a>' +
@@ -165,7 +165,6 @@
           '</div>' +
         '</nav>' +
         '<div class="header__cta">' +
-          '<button class="btn btn--ghost" type="button" data-open="results">' + icon('file') + 'Resultados</button>' +
           '<button class="btn btn--primary" type="button" data-open="booking">' + icon('calendar') + 'Agenda tu hora</button>' +
         '</div>' +
         '<button class="burger" type="button" data-nav-open aria-controls="nav" aria-expanded="false" aria-label="Abrir menú">' + icon('menu') + '</button>' +

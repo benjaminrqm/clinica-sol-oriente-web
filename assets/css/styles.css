@@ -117,6 +117,8 @@ button { font: inherit; cursor: pointer; }
 .topbar__info { display: flex; gap: 1.5rem; align-items: center; }
 .topbar__info span { display: inline-flex; align-items: center; gap: .4rem; }
 .topbar .ico { width: 15px; height: 15px; }
+.topbar a { white-space: nowrap; display: inline-flex; align-items: center; gap: .35rem; }
+@media (max-width: 1100px) { .topbar__res { display: none !important; } }
 @media (max-width: 860px) { .topbar__addr { display: none !important; } }
 @media (max-width: 560px) { .topbar__hours { display: none !important; } }
 
@@ -144,10 +146,12 @@ button { font: inherit; cursor: pointer; }
 .burger .ico { width: 24px; height: 24px; }
 
 .nav__mobile-cta, .nav__close { display: none !important; }
-@media (max-width: 1100px) {
+@media (max-width: 1240px) {
   .header__cta .btn--ghost { display: none; }
+  .nav__link { padding: .6rem .6rem; }
+  .header .wrap { gap: 1rem; }
 }
-@media (max-width: 980px) {
+@media (max-width: 1100px) {
   .burger { display: inline-flex; }
   .header__cta { display: none; }
   .nav { position: fixed; inset: 0 0 0 auto; width: min(380px, 88vw); background: #fff; flex-direction: column; align-items: stretch; padding: 1.25rem; transform: translateX(100%); visibility: hidden; transition: transform .28s ease, visibility 0s linear .28s; box-shadow: -20px 0 40px -20px rgba(20,17,109,.35); overflow-y: auto; z-index: 80; margin: 0; }

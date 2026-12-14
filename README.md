@@ -36,7 +36,7 @@ Casi todo lo que cambia seguido está en **`assets/js/data.js`**:
 - **Noticias**: la primera de la lista es la más grande en el inicio. Las imágenes van en `img/fotos/`. Usa imágenes livianas (.webp, menos de 300 KB) y, para videos, enlaza a YouTube o Instagram en vez de subir el archivo.
 - **Educación en salud**: enlaces a los artículos publicados.
 
-Los estilos están en `assets/css/styles.css`. Usa una sola tipografía (Poppins) y una escala de tamaños fija definida al inicio del archivo.
+Los estilos están en `assets/css/styles.css`. Cuando cambies CSS o JS, sube el número `?v=` en las páginas para que los navegadores no muestren la versión anterior. Usa una sola tipografía (Poppins) y una escala de tamaños fija definida al inicio del archivo.
 
 ## Formularios
 
