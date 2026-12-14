@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Vista previa: quitar "noindex" y borrar robots.txt al pasar a producción -->
+<meta name="robots" content="noindex, nofollow">
+<title>Equipo médico | Clínica Sol Oriente</title>
+<meta name="description" content="Conoce a los médicos y profesionales de Clínica Sol Oriente en Melipilla y agenda tu hora en línea con quien prefieras.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CL">
+<meta property="og:site_name" content="Clínica Sol Oriente">
+<meta property="og:title" content="Equipo médico | Clínica Sol Oriente">
+<meta property="og:description" content="Conoce a los médicos y profesionales de Clínica Sol Oriente en Melipilla y agenda tu hora en línea con quien prefieras.">
+<meta property="og:image" content="img/brand/og-image.jpg">
+<meta name="theme-color" content="#14116D">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="img/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script src="assets/js/data.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+</head>
+<body data-page="equipo">
+<div id="site-header"></div>
+<main id="main">
+
+<section class="page-hero"><div class="page-hero__bg"><img src="img/fotos/equipo-direccion.webp" alt=""></div>
+  <div class="wrap">
+    <div class="crumbs"><a href="index.html">Inicio</a><span>/</span><span>Equipo médico</span></div>
+    <h1>Equipo médico</h1>
+    <p class="lead">Conoce a los profesionales que te atienden. Busca por nombre o especialidad y agenda directamente con quien prefieras.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="filters">
+      <div class="search">
+        <i data-i="search"></i>
+        <label class="sr-only" for="q">Buscar profesional</label>
+        <input class="input" id="q" type="search" placeholder="Busca por nombre o especialidad" autocomplete="off" data-team-q>
+      </div>
+      <label class="sr-only" for="esp">Especialidad</label>
+      <select class="input" id="esp" data-team-esp style="max-width:300px"></select>
+      <span class="count" data-team-count aria-live="polite"></span>
+    </div>
+    <div class="team-grid" data-team></div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:0">
+  <div class="wrap">
+    <div class="cta-band reveal">
+      <div>
+        <h2>¿Necesitas ayuda para elegir?</h2>
+        <p>Escríbenos por WhatsApp y te ayudamos a encontrar al profesional indicado para ti.</p>
+      </div>
+      <div class="btn-row">
+        <button class="btn btn--light" type="button" data-open="booking"><i data-i="calendar"></i>Agenda tu hora</button>
+        <a class="btn btn--outline-light" href="https://wa.me/56982086470?text=Hola%2C%20quiero%20hacer%20una%20consulta." target="_blank" rel="noopener"><i data-i="whatsapp"></i>WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+<div id="site-footer"></div>
+</body>
+</html>
