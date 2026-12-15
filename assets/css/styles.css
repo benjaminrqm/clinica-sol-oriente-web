@@ -183,11 +183,11 @@ h1.has-hl, .has-hl { line-height: 1.36; }
 .topbar a { color: #fff; font-weight: 500; white-space: nowrap; display: inline-flex; align-items: center; gap: .35rem; }
 .topbar a:hover { color: var(--celeste); }
 .topbar__info { display: flex; gap: 1.5rem; align-items: center; }
-.topbar__info span { display: inline-flex; align-items: center; gap: .4rem; }
+.topbar__info span { display: inline-flex; align-items: center; gap: .4rem; white-space: nowrap; }
 .topbar .ico { width: 15px; height: 15px; }
 @media (max-width: 1100px) { .topbar__res { display: none !important; } }
 @media (max-width: 860px) { .topbar__addr { display: none !important; } }
-@media (max-width: 560px) { .topbar__hours { display: none !important; } }
+@media (max-width: 640px) { .topbar__hours { display: none !important; } }
 
 /* ===== Header con placa azul del logo ===== */
 .header { position: sticky; top: 0; z-index: 60; background: #fff; box-shadow: 0 1px 0 var(--borde), 0 8px 24px -20px rgba(27, 31, 94, .5); }
