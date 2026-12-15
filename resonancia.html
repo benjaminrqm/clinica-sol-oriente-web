@@ -19,21 +19,21 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap">
-<link rel="stylesheet" href="assets/css/styles.css?v=3">
-<script src="assets/js/data.js?v=3" defer></script>
-<script src="assets/js/site.js?v=3" defer></script>
+<link rel="stylesheet" href="assets/css/styles.css?v=4">
+<script src="assets/js/data.js?v=4" defer></script>
+<script src="assets/js/site.js?v=4" defer></script>
 </head>
 <body data-page="centros">
 <div id="site-header"></div>
 <main id="main">
 
-<section class="page-hero page-hero--split">
+<section class="page-hero page-hero--photo page-hero--split">
   <div class="page-hero__bg"><img src="img/fotos/resonador-sala.webp" alt=""></div>
   <div class="wrap">
-    <div>
+    <div class="page-hero__text">
       <div class="crumbs"><a href="index.html">Inicio</a><span>/</span><span>Centros especializados</span><span>/</span><span>Resonancia magnética</span></div>
       <span class="tag"><i data-i="mri"></i>Centro de Resonancia Magnética</span>
-      <h1>Tu resonancia magnética, aquí en Melipilla</h1>
+      <h1 class="has-hl"><strong>Tu resonancia magnética,</strong> <span class="hl hl--azul">aquí en Melipilla</span></h1>
       <p class="lead">Un examen sin radiación, informado por radiólogos especialistas, en un ambiente pensado para que te sientas cómodo y tranquilo.</p>
       <div class="btn-row">
         <a class="btn btn--light" href="https://agendaweb.salutem.cl/app/agenda-web/procedimiento/0219/soloriente/inicio" target="_blank" rel="noopener"><i data-i="calendar"></i>Agendar en línea</a>
@@ -41,7 +41,7 @@
       </div>
     </div>
     <form class="form-card" data-rm-form>
-      <h2>Solicita tu hora</h2>
+      <h2><strong>Solicita</strong> tu hora</h2>
       <p>Completa tus datos y envíanos tu solicitud por WhatsApp. Te respondemos para coordinar tu examen.</p>
       <div class="form-grid">
         <div class="field full"><label for="rm-nombre">Nombre completo</label><input class="input" id="rm-nombre" name="nombre" autocomplete="name" required></div>
@@ -62,7 +62,7 @@
       <div class="block__img reveal"><img src="img/fotos/resonador-paciente.webp" alt="Paciente preparándose para su resonancia junto al equipo de la clínica" loading="lazy"></div>
       <div>
         <span class="kicker">El examen</span>
-        <h2 class="title">¿Qué es una resonancia magnética?</h2>
+        <h2 class="title"><strong>¿Qué es</strong> una resonancia magnética?</h2>
         <p>Es un examen no invasivo que usa un campo magnético y ondas de radio para obtener imágenes detalladas de tus órganos y tejidos. A diferencia de una radiografía o un escáner, no usa radiación.</p>
         <ul class="checks">
           <li><i data-i="check"></i>Un equipo de alta tecnología que obtiene las imágenes en menos tiempo.</li>
@@ -76,14 +76,18 @@
 
 <section class="section section--tint">
   <div class="wrap">
-    <div class="head">
-      <span class="kicker">Tu equipo</span>
-      <h2 class="title">Quiénes informan tu examen</h2>
-    </div>
-    <div class="grid grid--3">
-      <div class="card reveal"><span class="ico-badge"><i data-i="award"></i></span><h3>Radiólogos con subespecialidad</h3><p>Especialistas en músculos y articulaciones, cuerpo y neurorradiología, con formación continua.</p></div>
-      <div class="card reveal"><span class="ico-badge"><i data-i="users"></i></span><h3>Liderado por el Dr. Rodrigo Marín</h3><p>Presidente del área musculoesquelética de la Sociedad Chilena de Radiología.</p></div>
-      <div class="card reveal"><span class="ico-badge"><i data-i="smile"></i></span><h3>Tecnólogos centrados en ti</h3><p>Cuidan tu comodidad y tu seguridad durante todo el examen.</p></div>
+    <div class="block">
+      <div>
+        <span class="kicker">Tu equipo</span>
+        <h2 class="title"><strong>Quiénes informan</strong> tu examen</h2>
+        <p class="lead">Tus imágenes las revisa un equipo de radiólogos especialistas, aquí en la clínica.</p>
+        <ul class="checks">
+          <li><strong>Radiólogos con subespecialidad:</strong> músculos y articulaciones, cuerpo y neurorradiología, con formación continua.</li>
+          <li><strong>Liderado por el Dr. Rodrigo Marín,</strong> presidente del área musculoesquelética de la Sociedad Chilena de Radiología.</li>
+          <li><strong>Tecnólogos centrados en ti,</strong> que cuidan tu comodidad y tu seguridad durante todo el examen.</li>
+        </ul>
+      </div>
+      <div class="block__img block__img--ilu block__img--white reveal"><img src="img/ilustraciones/monitor.webp" alt="Ilustración de una radióloga revisando una resonancia de rodilla" loading="lazy" width="900" height="435"></div>
     </div>
   </div>
 </section>
@@ -92,7 +96,7 @@
   <div class="wrap">
     <div class="head">
       <span class="kicker">Exámenes disponibles</span>
-      <h2 class="title">¿Qué zona necesitas estudiar?</h2>
+      <h2 class="title"><strong>¿Qué zona</strong> necesitas estudiar?</h2>
       <p class="lead">Si no encuentras tu examen en la lista, escríbenos y te orientamos.</p>
     </div>
     <details class="acc reveal" open><summary>Musculoesquelética <span class="muted small" style="font-weight:400;margin-left:auto">10 exámenes</span><i data-i="plus"></i></summary><div class="acc__body"><ul><li>Pelvis ósea</li><li>Rodilla</li><li>Mano, muñeca y dedos</li><li>Brazo y antebrazo</li><li>Codo</li><li>Hombro y escápula</li><li>Pie, antepié y tobillo</li><li>Pierna</li><li>Muslo y cadera</li><li>Articulaciones sacroilíacas</li></ul></div></details>
@@ -109,7 +113,7 @@
   <div class="wrap">
     <div class="head">
       <span class="kicker">Antes de tu examen</span>
-      <h2 class="title">Cómo prepararte</h2>
+      <h2 class="title"><strong>Cómo</strong> prepararte</h2>
       <p class="lead">Sigue estas indicaciones generales para cuidar tu seguridad y la calidad de tu examen.</p>
     </div>
     <div class="grid grid--4">
@@ -125,7 +129,7 @@
   <div class="wrap">
     <div class="cta-band reveal">
       <div>
-        <h2>Agenda tu resonancia magnética</h2>
+        <h2><strong>Agenda</strong> tu resonancia magnética</h2>
         <p>Agenda en línea o escríbenos al +56 9 9066 3631. Si eres afiliado a Caja Los Andes, tienes descuento en tu resonancia.</p>
       </div>
       <div class="btn-row">

@@ -56,6 +56,8 @@
     mri: '<circle cx="12" cy="11" r="7"/><circle cx="12" cy="11" r="3"/><path d="M3 21h18M7 18v3M17 18v3"/>',
     bandage: '<rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 6v12M18 6v12M10 10h.01M10 14h.01M14 10h.01M14 14h.01"/>',
     shield: '<path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/>',
+    play: '<path d="M8 5.5v13l11-6.5z"/>',
+    share: '<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
     instagram: '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/>',
     plus: '<path d="M12 5v14M5 12h14"/>',
     info: '<circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/>',
@@ -119,23 +121,23 @@
       { t: 'Kinesiología', d: 'Rehabilitación y movimiento', href: 'servicios.html#kinesiologia', i: 'move' },
       { t: 'Resultados en línea', d: 'Laboratorio e imagenología', href: '#resultados', i: 'file', open: 'results' }
     ] },
-    { t: 'Centros', key: 'centros', sub: [
+    { t: 'Centros', key: 'centros', also: ['resonancia', 'dolor'], sub: [
       { t: 'Centro de Resonancia Magnética', d: 'Tus exámenes, sin viajar a Santiago', href: 'resonancia.html', i: 'mri' },
       { t: 'Unidad de Tratamiento del Dolor', d: 'Un equipo para tu dolor persistente', href: 'dolor.html', i: 'pulse' }
     ] },
     { t: 'Equipo médico', href: 'equipo.html', key: 'equipo' },
     { t: 'Convenios', href: 'convenios.html', key: 'convenios' },
-    { t: 'Nosotros', key: 'nosotros', sub: [
+    { t: 'Nosotros', key: 'nosotros', also: ['noticias', 'educacion'], sub: [
       { t: 'Quiénes somos', d: 'Misión, visión y valores', href: 'nosotros.html', i: 'love' },
       { t: 'Noticias', d: 'Lo nuevo en la clínica', href: 'noticias.html', i: 'news' },
-      { t: 'Educación en salud', d: 'Artículos de nuestros profesionales', href: L.educacion, i: 'book', ext: true },
+      { t: 'Educación en salud', d: 'Artículos de nuestros profesionales', href: 'educacion.html', i: 'book' },
       { t: 'Contacto y ubicación', d: C.direccion, href: 'nosotros.html#contacto', i: 'pin' }
     ] }
   ];
 
   function navHTML() {
     return NAV.map(function (n, idx) {
-      var cur = PAGE === n.key ? ' aria-current="page"' : '';
+      var cur = (PAGE === n.key || (n.also && n.also.indexOf(PAGE) > -1)) ? ' aria-current="page"' : '';
       if (!n.sub) return '<li class="nav__item"><a class="nav__link" href="' + n.href + '"' + cur + '>' + n.t + '</a></li>';
       var items = n.sub.map(function (s) {
         var attrs = (s.ext ? EXT : '') + (s.open ? ' data-open="' + s.open + '"' : '');
@@ -154,7 +156,7 @@
         '<div class="topbar__info"><a class="topbar__res" href="#resultados" data-open="results">' + icon('file') + ' Resultados en línea</a><a href="tel:' + C.mesaCentralTel + '">' + icon('phone') + ' Mesa central ' + C.mesaCentral + '</a><a href="' + WA_MAIN + '"' + EXT + '>' + icon('whatsapp') + ' WhatsApp</a></div>' +
       '</div></div>' +
       '<header class="header"><div class="wrap">' +
-        '<a class="brand" href="index.html" aria-label="Clínica Sol Oriente, inicio"><img src="img/brand/logo-color.png" alt="Clínica Sol Oriente" width="147" height="46"></a>' +
+        '<a class="brand" href="index.html" aria-label="Clínica Sol Oriente, inicio"><img src="img/brand/logo-blanco.png" alt="Clínica Sol Oriente" width="134" height="42"></a>' +
         '<nav class="nav" id="nav" aria-label="Menú principal">' +
           '<button class="burger nav__close" type="button" data-nav-close aria-label="Cerrar menú">' + icon('close') + '</button>' +
           '<ul>' + navHTML() + '</ul>' +
@@ -174,9 +176,10 @@
 
   function footerHTML() {
     var y = new Date().getFullYear();
-    return '<footer class="footer"><div class="wrap">' +
+    return '<footer class="footer">' +
+      '<div class="footer__band"><div class="wrap"><p><strong>¡Tu salud es</strong> nuestra pasión!</p></div></div>' +
+      '<div class="wrap">' +
       '<img class="footer__logo" src="img/brand/logo-blanco.png" alt="Clínica Sol Oriente" width="173" height="54" loading="lazy">' +
-      '<p class="footer__tag">Tu salud es nuestra pasión</p>' +
       '<div class="footer__cols">' +
         '<div><h4>Atención</h4><ul>' +
           '<li><a href="#agenda" data-open="booking">Agenda tu hora</a></li>' +
@@ -196,7 +199,7 @@
         '<div><h4>Clínica</h4><ul>' +
           '<li><a href="nosotros.html">Quiénes somos</a></li>' +
           '<li><a href="noticias.html">Noticias</a></li>' +
-          '<li><a href="' + L.educacion + '"' + EXT + '>Educación en salud</a></li>' +
+          '<li><a href="educacion.html">Educación en salud</a></li>' +
           '<li><a href="#derivadores" data-open="derivadores">Médicos derivadores</a></li>' +
           '<li><a href="sugerencias.html">Sugerencias y reclamos</a></li>' +
           '<li><a href="' + L.privacidad + '"' + EXT + '>Política de privacidad</a></li>' +
@@ -482,10 +485,93 @@
       '<div class="post__body"><div class="post__meta"><span class="post__cat">' + esc(n.categoria) + '</span><span>' + fecha(n.fecha) + '</span></div>' +
       '<h3>' + esc(n.titulo) + '</h3><p>' + esc(n.bajada) + '</p><span class="link-arrow">Leer noticia' + icon('arrow') + '</span></div></a>';
   }
-  function eduCard(a) {
-    return '<a class="card card--flex edu reveal" href="' + L.educacion + a.url + '"' + EXT + '>' +
-      '<span class="kicker" style="margin:0">' + esc(a.categoria) + '</span><h3 style="margin:0">' + esc(a.titulo) + '</h3>' +
-      '<span class="edu__author"><img src="' + a.foto + '" alt="" loading="lazy">' + esc(a.autor) + '</span></a>';
+  /* ---------- Educación en salud (assets/js/articulos.js) ---------- */
+  var ART = (window.ARTICULOS || []).slice().sort(function (a, b) { return b.fecha.localeCompare(a.fecha); });
+  function artById(id) { for (var i = 0; i < ART.length; i++) if (ART[i].id === id) return ART[i]; return null; }
+  function iniciales(n) { return n.replace(/^(Dra?\.|Klgo\.|Klga\.)\s*/i, '').split(/\s+/).slice(0, 2).map(function (w) { return w.charAt(0); }).join('').toUpperCase(); }
+  function eduPh(a) {
+    if (a.imagen) return '<div class="edu-ph"><img class="edu-ph__photo" src="' + esc(a.imagen) + '" alt="" loading="lazy"></div>';
+    var e = a.especialista;
+    return '<div class="edu-ph">' + (e.foto ? '<img class="edu-ph__face" src="' + esc(e.foto) + '" alt="" loading="lazy">' : '<span class="edu-ph__ini">' + iniciales(e.nombre) + '</span>') + '</div>';
+  }
+  function eduAuthor(e) {
+    return '<span class="edu__author">' + (e.foto ? '<img src="' + esc(e.foto) + '" alt="" loading="lazy">' : '') + '<span><strong>' + esc(e.nombre) + '</strong>' + esc(e.cargo) + '</span></span>';
+  }
+  function eduCard(a, cls) {
+    return '<a class="' + (cls || 'edu-card') + ' reveal" href="articulo.html?id=' + encodeURIComponent(a.id) + '">' + eduPh(a) +
+      '<div class="edu-card__body"><span class="kicker">' + esc(a.categoria) + '</span><h3>' + esc(a.titulo) + '</h3>' +
+      '<p>' + esc(a.bajada) + '</p>' + eduAuthor(a.especialista) + '</div></a>';
+  }
+  function agendaBox() {
+    return '<div class="side-box side-box--azul"><h2><strong>¿Tienes dudas</strong> sobre tu salud?</h2>' +
+      '<p>Conversa con nuestros especialistas, aquí en Melipilla. Te escuchamos y te explicamos con calma.</p>' +
+      '<button class="btn btn--light btn--block" type="button" data-open="booking">' + icon('calendar') + 'Agenda tu hora</button>' +
+      '<small>Atendemos Fonasa, Isapre y particular</small></div>';
+  }
+  function initEdu(el) {
+    var cats = ['Todos'];
+    ART.forEach(function (a) { if (cats.indexOf(a.categoria) < 0) cats.push(a.categoria); });
+    el.innerHTML = '<div class="edu-layout"><div>' +
+      '<div class="chips" role="group" aria-label="Filtrar por tema">' + cats.map(function (c, i) {
+        return '<button class="chip" type="button" data-cat="' + esc(c) + '" aria-pressed="' + (i === 0) + '">' + esc(c) + '</button>';
+      }).join('') + '</div><div data-edu-list></div></div>' +
+      '<aside><div class="sticky">' + agendaBox() + '</div></aside></div>';
+    var list = $('[data-edu-list]', el);
+    function draw(cat) {
+      var items = cat === 'Todos' ? ART : ART.filter(function (a) { return a.categoria === cat; });
+      if (!items.length) { list.innerHTML = '<p class="empty">Pronto publicaremos artículos sobre este tema.</p>'; return; }
+      list.innerHTML = eduCard(items[0], 'edu-main') +
+        (items.length > 1 ? '<div class="grid grid--2">' + items.slice(1).map(function (a) { return eduCard(a); }).join('') + '</div>' : '');
+      observe();
+    }
+    $$('.chip', el).forEach(function (b) {
+      b.addEventListener('click', function () {
+        $$('.chip', el).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        draw(b.getAttribute('data-cat'));
+      });
+    });
+    draw('Todos');
+  }
+  function initArticle(el) {
+    var id = new URLSearchParams(location.search).get('id');
+    var a = artById(id) || ART[0];
+    var hero = $('[data-art-hero]');
+    if (!a) { el.innerHTML = '<p class="empty">Artículo no encontrado. <a href="educacion.html">Ver todos los artículos</a></p>'; return; }
+    var e = a.especialista, pro = e.id ? proById(e.id) : null;
+    document.title = a.titulo + ' | Clínica Sol Oriente';
+    if (hero) hero.innerHTML = '<div class="crumbs"><a href="index.html">Inicio</a><span>/</span><a href="educacion.html">Educación en salud</a></div>' +
+      '<span class="kicker">' + esc(a.categoria) + '</span><h1><strong>' + esc(a.titulo) + '</strong></h1>' +
+      '<p class="lead">' + esc(a.bajada) + '</p>' +
+      '<div class="art__meta"><span>' + fecha(a.fecha) + '</span><span>' + a.lectura + ' min de lectura</span>' +
+      '<button class="art__share" type="button" data-share aria-label="Compartir artículo">' + icon('share') + '</button></div>';
+    function item(i) { return typeof i === 'string' ? esc(i) : '<strong>' + esc(i.b) + '</strong> ' + esc(i.t); }
+    var body = a.cuerpo.map(function (b) {
+      if (b.h) return '<h2>' + esc(b.h) + '</h2>';
+      if (b.lista) return '<ul>' + b.lista.map(function (i) { return '<li>' + item(i) + '</li>'; }).join('') + '</ul>';
+      if (b.numerada) return '<ol>' + b.numerada.map(function (i) { return '<li>' + item(i) + '</li>'; }).join('') + '</ol>';
+      if (b.destacado) return '<p class="destacado">' + esc(b.destacado) + '</p>';
+      if (b.cita) return '<blockquote><p>' + esc(b.cita) + '</p><footer>' + esc(e.nombre) + ', ' + esc(e.cargo.toLowerCase()) + '</footer></blockquote>';
+      return '<p>' + esc(b.p) + '</p>';
+    }).join('');
+    var agenda = pro ? agendaUrl(pro.agenda) : null;
+    var rel = ART.filter(function (x) { return x.id !== a.id; }).slice(0, 3);
+    el.innerHTML = '<div class="edu-layout"><article class="art">' +
+      '<p class="art__valid">Artículo validado por <strong>' + esc(e.nombre) + '</strong>, ' + esc(e.cargo.toLowerCase()) + ' de Clínica Sol Oriente.</p>' +
+      '<div class="art__body">' + body + '</div>' +
+      '<p class="art__note">Esta información es educativa y no reemplaza la evaluación de un profesional de salud. Si tienes síntomas o molestias, consulta con tu médico.</p>' +
+      '</article><aside><div class="sticky">' +
+      '<div class="side-box side-box--lav especialista"><p class="side-label">Artículo realizado en colaboración con</p>' +
+      (e.foto ? '<img class="especialista__face" src="' + esc(e.foto) + '" alt="' + esc(e.nombre) + '">' : '') +
+      '<h3>' + esc(e.nombre) + '</h3><p>' + esc(e.cargo) + '</p>' +
+      (agenda ? '<a class="btn btn--primary" href="' + agenda + '"' + EXT + '>' + icon('calendar') + 'Agenda con ' + esc(e.nombre.split(' ')[0]) + '</a>' : '') +
+      (pro ? '<button class="btn btn--ghost" type="button" data-profile="' + pro.id + '">Ver perfil</button>' : '') +
+      '</div>' + agendaBox() + '</div></aside></div>' +
+      (rel.length ? '<div style="margin-top:4rem"><h2 class="title"><strong>Te puede</strong> interesar</h2><div class="grid grid--3">' + rel.map(function (x) { return eduCard(x); }).join('') + '</div></div>' : '');
+    var sh = $('[data-share]');
+    if (sh) sh.addEventListener('click', function () {
+      if (navigator.share) navigator.share({ title: a.titulo, url: location.href }).catch(function () {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(location.href).then(function () { sh.setAttribute('aria-label', 'Enlace copiado'); sh.title = 'Enlace copiado'; });
+    });
   }
 
   /* ---------- Secciones dinámicas ---------- */
@@ -516,7 +602,13 @@
       el.innerHTML = postCard(n[0], 'post--main') + '<div class="news__side">' + n.slice(1, 3).map(function (x) { return postCard(x, 'post--row'); }).join('') + '</div>';
     });
 
-    $$('[data-edu]').forEach(function (el) { el.innerHTML = D.educacion.map(eduCard).join(''); });
+    $$('[data-edu]').forEach(function (el) { el.innerHTML = ART.slice(0, 3).map(function (a) { return eduCard(a); }).join(''); });
+
+    var edu = $('[data-edu-page]');
+    if (edu) initEdu(edu);
+
+    var art = $('[data-article]');
+    if (art) initArticle(art);
 
     var team = $('[data-team]');
     if (team) initTeam(team);
@@ -571,7 +663,7 @@
     }
     document.title = n.titulo + ' | Clínica Sol Oriente';
     hero.innerHTML = '<div class="crumbs"><a href="index.html">Inicio</a><span>/</span><a href="noticias.html">Noticias</a></div>' +
-      '<span class="kicker" style="color:#fff">' + esc(n.categoria) + ' · ' + fecha(n.fecha) + '</span><h1>' + esc(n.titulo) + '</h1><p class="lead">' + esc(n.bajada) + '</p>';
+      '<span class="kicker">' + esc(n.categoria) + ' · ' + fecha(n.fecha) + '</span><h1><strong>' + esc(n.titulo) + '</strong></h1><p class="lead">' + esc(n.bajada) + '</p>';
     var body = n.cuerpo.map(function (b) {
       if (b.p) return '<p>' + esc(b.p) + '</p>';
       if (b.cita) return '<blockquote><p>«' + esc(b.cita) + '»</p><cite>' + esc(b.autor) + '</cite></blockquote>';
@@ -582,7 +674,7 @@
     el.innerHTML = '<article class="article"><div class="article__img"><img src="' + n.imagen + '" alt=""></div>' + body +
       (n.enlace ? '<p style="margin-top:2rem"><a class="btn btn--primary" href="' + n.enlace.url + '"' + (/^http/.test(n.enlace.url) ? EXT : '') + '>' + esc(n.enlace.texto) + icon('arrow') + '</a></p>' : '') +
       '<p class="muted small" style="margin-top:2rem">Tu salud es nuestra pasión.</p></article>' +
-      '<div style="margin-top:4rem"><h2 class="title">Otras noticias</h2><div class="grid grid--3">' + others.map(function (x) { return postCard(x); }).join('') + '</div></div>';
+      '<div style="margin-top:4rem"><h2 class="title"><strong>Otras</strong> noticias</h2><div class="grid grid--3">' + others.map(function (x) { return postCard(x); }).join('') + '</div></div>';
   }
 
   function initRmForm(form) {

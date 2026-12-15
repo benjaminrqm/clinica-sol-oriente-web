@@ -9,7 +9,7 @@ Es un sitio estático (HTML, CSS y JavaScript, sin servidor ni base de datos), p
 
 | Archivo | Contenido |
 |---|---|
-| `index.html` | Inicio: agenda por pestañas, accesos rápidos, especialidades, servicios, centros especializados, equipo, convenio, noticias, educación y contacto |
+| `index.html` | Inicio: agenda por pestañas, accesos rápidos, especialidades, servicios, centros especializados, equipo, testimonios «Yo elijo», convenio, noticias, educación y contacto |
 | `especialidades.html` | Consultas médicas: cómo agendar en 3 pasos y las especialidades en tarjetas |
 | `equipo.html` | Equipo médico con buscador y filtro por especialidad (`equipo.html?esp=pediatria`) |
 | `servicios.html` | Laboratorio, imagenología, procedimientos, kinesiología y resultados en línea |
@@ -19,6 +19,8 @@ Es un sitio estático (HTML, CSS y JavaScript, sin servidor ni base de datos), p
 | `nosotros.html` | Quiénes somos, misión, visión, valores y contacto |
 | `noticias.html` | Noticias (lista y detalle con `noticias.html?id=...`) |
 | `sugerencias.html` | Elegir entre reclamo y felicitación o sugerencia |
+| `educacion.html` | Educación en salud: artículos con filtro por tema |
+| `articulo.html` | Detalle de un artículo (`articulo.html?id=diabetes-gestacional`), con la profesional que lo validó y su agenda |
 
 El encabezado, el pie de página, los botones fijos y las ventanas (agenda, resultados, médicos derivadores y perfiles) se generan desde `assets/js/site.js`, así que se cambian en un solo lugar.
 
@@ -34,9 +36,22 @@ Casi todo lo que cambia seguido está en **`assets/js/data.js`**:
   3. Guarda su foto en `img/equipo/<id>.webp`, en formato vertical 4:5 (560 × 700 px), con el mismo estilo de las demás.
   4. Con `destacado: true` aparece en el carrusel del inicio.
 - **Noticias**: la primera de la lista es la más grande en el inicio. Las imágenes van en `img/fotos/`. Usa imágenes livianas (.webp, menos de 300 KB) y, para videos, enlaza a YouTube o Instagram en vez de subir el archivo.
-- **Educación en salud**: enlaces a los artículos publicados.
+- **Educación en salud**: los artículos están en **`assets/js/articulos.js`** (no en `data.js`). Cada artículo es un bloque con `id`, `categoria`, `titulo`, `bajada`, `fecha`, `lectura`, `especialista` y `cuerpo`. El comentario al inicio del archivo explica los tipos de bloque (párrafo, subtítulo, lista, lista numerada, cita y destacado). Con `especialista.id` igual al `id` del profesional en `data.js`, el artículo muestra su botón de agenda y su perfil.
 
-Los estilos están en `assets/css/styles.css`. Cuando cambies CSS o JS, sube el número `?v=` en las páginas para que los navegadores no muestren la versión anterior. Usa una sola tipografía (Poppins) y una escala de tamaños fija definida al inicio del archivo.
+Los estilos están en `assets/css/styles.css`. Cuando cambies CSS o JS, sube el número `?v=` en las páginas (hoy `?v=4`) para que los navegadores no muestren la versión anterior.
+
+## Sistema visual
+
+El diseño sigue las piezas de la clínica (posts y carruseles de Illustrator, piezas de Canva):
+
+- **Paleta**: azul `#1F40D0`, marino `#1B1F5E`, morado `#4210A6`, lavanda `#EEF0FE`, celeste `#B9C4F7` y naranja `#F39938` como acento. Están como variables al inicio de `styles.css`.
+- **Tipografía**: una sola familia, Poppins. Los títulos van en dos pesos, como en los posts: la primera parte en negrita dentro de `<strong>` y el resto en regular. Ejemplo: `<h2><strong>Encuentra</strong> a tu especialista</h2>`.
+- **Palabras destacadas en caja**: `<span class="hl">sin salir de Melipilla</span>` (marino) o `hl hl--azul` sobre fondos oscuros.
+- **Etiquetas**: `<span class="kicker">` es una píldora azul (blanca sobre fondos oscuros).
+- **Viñetas**: `<ul class="checks">` con un punto de color y la primera parte en `<strong>`.
+- **Ilustraciones**: `img/ilustraciones/` tiene recortes de los carruseles (laboratorio, rayos X, resonancia, dolor, radiólogos y otras). Cada una conserva el color de fondo del post original, así que se ponen sobre un fondo del mismo color.
+- **Cabeceras de página**: `page-hero` (azul), `page-hero--navy`, `page-hero--lav`, `page-hero--lav2` o `page-hero--photo`, con `page-hero__ilu` para la ilustración.
+- **Testimonios «Yo elijo»**: portadas en `img/yo-elijo/`. Solo se usan pacientes adultos con consentimiento vigente.
 
 ## Formularios
 

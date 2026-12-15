@@ -34,8 +34,7 @@ window.CSO = {
     resultadosImagenesCuenta: "https://mtkportal.com/7263a14c-1d44-41ba-8dc6-a90534e5e342",
     reclamos: "https://clinicasoloriente.cl/reclamos/",
     sugerencias: "https://clinicasoloriente.cl/felicitaciones-sugerencias/",
-    privacidad: "https://clinicasoloriente.cl/privacidad/",
-    educacion: "https://benjaminrqm.github.io/cso-educacion-salud/"
+    privacidad: "https://clinicasoloriente.cl/privacidad/"
   },
 
   /* Especialidades. "id" se usa en "equipo" para agrupar a cada profesional. */
@@ -186,12 +185,6 @@ window.CSO = {
       ],
       enlace: { texto: "Agenda tu radiografía", url: "https://agendaweb.salutem.cl/app/agenda-web/procedimiento/BF24/soloriente/inicio" }
     }
-  ],
-
-  /* Educación en salud (sección publicada aparte; se enlaza desde aquí) */
-  educacion: [
-    { titulo: "¿Por qué tengo sueño después de comer y hambre al poco rato?", categoria: "Nutrición", autor: "Francisca Carreño", foto: "img/equipo/francisca-carreno.webp", url: "articulo.html?id=sueno-y-hambre-despues-de-comer" },
-    { titulo: "Diabetes gestacional: qué es, cómo se detecta y cómo cuidarte", categoria: "Embarazo y nutrición", autor: "Macarena Goitía", foto: "img/equipo/macarena-goitia.webp", url: "articulo.html?id=diabetes-gestacional" },
-    { titulo: "Alimentación complementaria: cuándo comenzar y qué ofrecer a tu bebé", categoria: "Nutrición infantil", autor: "Gabriela Catalán", foto: "img/equipo/gabriela-catalan.webp", url: "articulo.html?id=alimentacion-complementaria" }
   ]
+  /* Los artículos de Educación en salud están en assets/js/articulos.js */
 };
