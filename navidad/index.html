@@ -19,12 +19,12 @@
 <link rel="icon" href="isotipo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Poppins:wght@300;400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Tinos:ital,wght@0,400;1,400&display=swap">
 <style>
   :root{
     --marino:#1B1F5E; --tinta:#15173A; --crema:#F7F4EC; --oro:#B8954A;
     --titulo:"Bodoni Moda","Didot","Bodoni 72",Georgia,serif;
-    --texto:"Poppins","Helvetica Neue",Arial,sans-serif;
+    --texto:"Times New Roman",Times,Tinos,serif;
     --ew:min(72vw,300px,calc(50svh * .74));
     --eh:calc(var(--ew) / .74);
   }
@@ -39,7 +39,7 @@
     background-size:1400px 1400px, cover;
   }
   #polvo{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
-  .sc{font-family:var(--texto);font-weight:500;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase}
+  .sc{font-family:var(--texto);font-weight:400;font-size:11px;letter-spacing:.3em;text-transform:uppercase}
   .papel{background-color:var(--crema);
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5  0 0 0 0 .45  0 0 0 0 .35  0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23p)'/%3E%3C/svg%3E")}
   .puntos{background-color:var(--marino);background-image:radial-gradient(circle,rgba(217,191,126,.5) 0 1px,transparent 1.6px);background-size:16px 16px}
@@ -50,8 +50,8 @@
   .intro{display:flex;flex-direction:column;align-items:center;gap:10px;transition:opacity .6s ease, transform .8s ease}
   .intro .sc{color:var(--marino)}
   .intro .linea{width:36px;height:1px;background:var(--oro)}
-  .intro h2{font-weight:300;font-size:clamp(14px,3.9vw,16px);color:#4a4a63}
-  .intro .nombre{font-weight:500;font-size:clamp(22px,6.4vw,30px);line-height:1.2;max-width:18ch}
+  .intro h2{font-style:italic;font-weight:400;font-size:clamp(17px,4.6vw,19px);color:#4a4a63}
+  .intro .nombre{font-style:italic;font-weight:400;font-size:clamp(28px,8vw,36px);line-height:1.2;max-width:18ch}
   .pista{color:#7c7466;animation:pulso 2.4s ease-in-out infinite;transition:opacity .4s}
   @keyframes pulso{50%{opacity:.45}}
   .abierto .intro{opacity:0;transform:translateY(-20px)}
@@ -83,7 +83,7 @@
   .frente .abajo{background:linear-gradient(0deg,#F6F3EC,#ECE7DC);clip-path:polygon(0 100%,50% 47%,100% 100%)}
   .para{z-index:4;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:5px;padding:0 8% 9%;pointer-events:none}
   .para .sc{font-size:8.5px;color:#8a8170}
-  .para b{font-weight:500;font-size:clamp(14px,4.2vw,17px);line-height:1.2}
+  .para b{font-style:italic;font-weight:400;font-size:clamp(17px,5vw,21px);line-height:1.2}
   .sello{position:absolute;z-index:6;left:50%;top:40%;width:clamp(46px,13vw,56px);aspect-ratio:1;transform:translate(-50%,-50%);
     border-radius:50%;display:grid;place-items:center;
     background:radial-gradient(circle at 38% 32%,#E9D59C,#C4A257 55%,#9C7A35);
@@ -120,15 +120,15 @@
   .contenido .sup2{font-size:2.4cqw;margin-top:1.8cqw;color:#6d6a80}
   h1{font-family:var(--titulo);font-weight:400;font-size:12.5cqw;line-height:1.02;letter-spacing:.015em;text-transform:uppercase;margin:4cqw 0 4cqw}
   .filete{width:10cqw;height:1px;background:var(--oro);margin:0 auto 5cqw}
-  .saludo{font-weight:500;font-size:4.3cqw;margin-bottom:3cqw}
-  .cuerpo p{font-weight:300;font-size:3.9cqw;line-height:1.55;color:#2c2d4a;margin:0 auto 2.4cqw}
+  .saludo{font-style:italic;font-weight:400;font-size:5cqw;margin-bottom:3cqw}
+  .cuerpo p{font-style:italic;font-weight:400;font-size:4.35cqw;line-height:1.5;color:#2c2d4a;margin:0 auto 2.4cqw}
   .deseo{margin-top:4cqw}
   .deseo .sc{display:block;font-size:2.6cqw;margin-bottom:2cqw}
   .deseo b{display:block;font-family:var(--titulo);font-weight:400;font-size:7cqw;letter-spacing:.02em;text-transform:uppercase;line-height:1.1}
   .firma{margin-top:4.5cqw;display:flex;flex-direction:column;align-items:center;gap:1.8cqw}
   .firma img{width:7cqw;height:7cqw}
   .firma .sc{font-size:2.6cqw}
-  .firma em{font-style:normal;font-weight:300;font-size:3cqw;color:#6a6880}
+  .firma em{font-style:italic;font-weight:400;font-size:3.5cqw;color:#6a6880}
 
   .otra{position:fixed;z-index:30;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);
     background:none;border:none;cursor:pointer;color:#7c7466;padding:10px 14px;border-bottom:1px solid rgba(124,116,102,.35);
