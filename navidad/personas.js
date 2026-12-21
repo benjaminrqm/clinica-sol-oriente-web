@@ -26,8 +26,8 @@ window.PERSONAS = {
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos compartidos por nuestra comuna."
     ] },
   "juan-pablo-barros": { nombre: "Juan Pablo Barros", saludo: "Estimado Juan Pablo",  tipo: "comunidad" },
-  "directora-hospital": { nombre: "Directora del Hospital de Melipilla", saludo: "Estimada directora", tipo: "comunidad",
-    intro: "la Directora del Hospital de Melipilla", sobre: "Sra. Directora",
+  "directora-hospital": { nombre: "Luz Quiroga", saludo: "Estimada directora Luz Quiroga", tipo: "comunidad",
+    intro: "la directora Luz Quiroga", sobre: "Luz Quiroga",
     mensaje: [
       "En esta Navidad queremos agradecerle por el trabajo que usted y su equipo realizan por la salud de Melipilla.",
       "Cuidar a las familias de la provincia es una tarea que compartimos, y nos alegra hacerla en una misma red, con cercanía y respeto por cada paciente.",
