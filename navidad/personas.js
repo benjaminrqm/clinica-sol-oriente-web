@@ -6,7 +6,7 @@
 
   tipo:
     "comunidad"  autoridades, vecinos y amigos de Melipilla (trato de usted)
-    "socio"      socios de la clínica
+    "socio"      socios de la clínica (trato de usted)
     "gerencia"   gerente general
     "equipo"     trabajadores de la clínica (para la segunda etapa)
   intro: opcional, lo que va después de "Tiene una carta de Navidad para..." (si no, el nombre).
@@ -47,9 +47,9 @@ window.MENSAJES = {
     "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos compartidos."
   ],
   socio: [
-    "En esta Navidad queremos agradecerte por la confianza y el compromiso que pusiste en Clínica Sol Oriente durante este año.",
-    "Cada paciente que atendemos con cariño en Melipilla también es fruto de tu apuesta por este proyecto.",
-    "Te deseamos una Navidad llena de paz junto a tu familia, y un 2027 próspero, con salud y nuevos desafíos que sigamos construyendo juntos."
+    "En esta Navidad queremos agradecerle por la confianza y el compromiso que ha puesto en Clínica Sol Oriente durante este año.",
+    "Cada paciente que atendemos con cariño en Melipilla también es fruto de su apuesta por este proyecto.",
+    "Le deseamos una Navidad llena de paz junto a su familia, y un 2027 próspero, con salud y nuevos desafíos que sigamos construyendo juntos."
   ],
   gerencia: [
     "En esta Navidad queremos agradecerte por guiar a Clínica Sol Oriente durante este año, con cercanía y con la mirada siempre puesta en nuestros pacientes.",

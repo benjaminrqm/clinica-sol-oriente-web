@@ -214,7 +214,7 @@
     document.getElementById('saludo').textContent = 'Querido equipo:';
   }
   var tipo = p ? p.tipo : 'equipo';
-  var usted = tipo === 'comunidad';
+  var usted = tipo === 'comunidad' || tipo === 'socio';
   if (!usted) {
     document.getElementById('pista').textContent = 'Toca el sobre para abrir';
     document.getElementById('sup').textContent = 'Clínica Sol Oriente te desea una';
