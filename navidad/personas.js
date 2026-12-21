@@ -1,0 +1,64 @@
+/*
+  Saludo de Navidad 2026 · Clínica Sol Oriente
+  ------------------------------------------------
+  Cada persona tiene su propio link:  .../navidad/?para=<clave>
+  Para agregar a alguien, copia un bloque y cambia la clave, el nombre y el tipo.
+
+  tipo:
+    "comunidad"  autoridades, vecinos y amigos de Melipilla (trato de usted)
+    "socio"      socios de la clínica
+    "gerencia"   gerente general
+    "equipo"     trabajadores de la clínica (para la segunda etapa)
+  intro: opcional, lo que va después de "Tiene una carta de Navidad para..." (si no, el nombre).
+  sobre: opcional, el nombre corto que va escrito en el sobre (si no, el nombre).
+  saludo: cómo empieza la carta. Si no se pone, se usa "Estimado/a + nombre".
+  mensaje: opcional. Si se pone, reemplaza el texto del tipo.
+*/
+
+window.PERSONAS = {
+  // Comunidad de Melipilla
+  "nubia-gonzalez":   { nombre: "Nubia González",   saludo: "Estimada Nubia",        tipo: "comunidad" },
+  "alcaldesa":        { nombre: "Alcaldesa Paula Gárate", saludo: "Estimada alcaldesa", tipo: "comunidad",
+    intro: "la alcaldesa Paula Gárate",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por el trabajo que realiza día a día por Melipilla y por su gente.",
+      "Melipilla es nuestra casa, y nos alegra sumar desde la salud para que las familias de la comuna encuentren una atención cercana, donde se les conoce por su nombre.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos compartidos por nuestra comuna."
+    ] },
+  "juan-pablo-barros": { nombre: "Juan Pablo Barros", saludo: "Estimado Juan Pablo",  tipo: "comunidad" },
+  "directora-hospital": { nombre: "Directora del Hospital de Melipilla", saludo: "Estimada directora", tipo: "comunidad",
+    intro: "la Directora del Hospital de Melipilla", sobre: "Sra. Directora",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por el trabajo que usted y su equipo realizan por la salud de Melipilla.",
+      "Cuidar a las familias de la provincia es una tarea que compartimos, y nos alegra hacerla en una misma red, con cercanía y respeto por cada paciente.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y mucho trabajo conjunto."
+    ] },
+  // Socios y gerencia
+  "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },
+  "alfonso-gonzalez": { nombre: "Alfonso González", saludo: "Estimado Alfonso", tipo: "socio" },
+  "jose-moraga":      { nombre: "José Moraga",      saludo: "Estimado José",    tipo: "socio" },
+  "hector-riquelme":  { nombre: "Héctor Riquelme",  saludo: "Estimado Héctor",  tipo: "gerencia" }
+};
+
+window.MENSAJES = {
+  comunidad: [
+    "En esta Navidad queremos darle las gracias por acompañar a Clínica Sol Oriente durante este año.",
+    "Melipilla es nuestra casa, y cada día trabajamos para que las familias de la provincia encuentren aquí una atención cercana, donde se les conoce por su nombre.",
+    "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos compartidos."
+  ],
+  socio: [
+    "En esta Navidad queremos agradecerte por la confianza y el compromiso que pusiste en Clínica Sol Oriente durante este año.",
+    "Cada paciente que atendemos con cariño en Melipilla también es fruto de tu apuesta por este proyecto.",
+    "Te deseamos una Navidad llena de paz junto a tu familia, y un 2027 próspero, con salud y nuevos desafíos que sigamos construyendo juntos."
+  ],
+  gerencia: [
+    "En esta Navidad queremos agradecerte por guiar a Clínica Sol Oriente durante este año, con cercanía y con la mirada siempre puesta en nuestros pacientes.",
+    "Cada logro del 2026 tiene detrás el trabajo de un equipo que se siente acompañado.",
+    "Te deseamos una Navidad llena de paz junto a tu familia, y un 2027 próspero, con salud y muchos sueños cumplidos."
+  ],
+  equipo: [
+    "En esta Navidad queremos darte las gracias por todo lo que entregaste este año.",
+    "Cada paciente que sale de la clínica sintiéndose bien cuidado lleva un pedacito de tu trabajo, tu paciencia y tu cariño.",
+    "Te deseamos una Navidad llena de paz junto a los tuyos, y un 2027 con salud, alegría y muchos motivos para celebrar."
+  ]
+};

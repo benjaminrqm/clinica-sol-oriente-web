@@ -76,3 +76,9 @@ python3 -m http.server 8000
 ```
 
 Luego abre http://localhost:8000
+
+## Saludo de Navidad 2026 (`navidad/`)
+
+Carta animada (sobre que se abre) para enviar por WhatsApp. Cada persona tiene su link: `navidad/?para=<clave>`.
+Las personas y los textos están en `navidad/personas.js`; para agregar a alguien se copia un bloque y se cambia la clave.
+Sin `?para=` muestra la versión para todo el equipo. `robots.txt` permite `/navidad/` solo para que WhatsApp muestre la vista previa del link (la página sigue con `noindex`).
