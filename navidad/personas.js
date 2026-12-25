@@ -68,6 +68,20 @@ window.PERSONAS = {
       "Detrás de cada diagnóstico oportuno hay un paciente más tranquilo, y eso también es parte de su aporte a Clínica Sol Oriente.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos."
     ] },
+  "bastian-alfaro":   { nombre: "Dr. Bastián Alfaro", saludo: "Estimado Dr. Alfaro", tipo: "comunidad",
+    intro: "el Dr. Bastián Alfaro", sobre: "Dr. Bastián Alfaro",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por la confianza y la cercanía que ha tenido con Clínica Sol Oriente durante este año.",
+      "Su compromiso con el bienestar de las personas es un ejemplo de lo que queremos seguir construyendo en Melipilla.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y mucho trabajo en conjunto."
+    ] },
+  "cristian-ull":     { nombre: "Dr. Cristian Ull", saludo: "Estimado Dr. Ull", tipo: "comunidad",
+    intro: "el Dr. Cristian Ull", sobre: "Dr. Cristian Ull",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por la dedicación y la calidez con que recibe a cada paciente en su consulta.",
+      "Muchas veces usted es la primera puerta de entrada a la clínica, y su trato hace que las personas vuelvan con confianza.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos logros."
+    ] },
   // Equipo
   "rodrigo-tobar":    { nombre: "Rodrigo Tobar", saludo: "Querido Rodrigo", tipo: "equipo",
     mensaje: [
