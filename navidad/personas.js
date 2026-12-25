@@ -33,6 +33,13 @@ window.PERSONAS = {
       "Cuidar a las familias de la provincia es una tarea que compartimos, y nos alegra hacerla en una misma red, con cercanía y respeto por cada paciente.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y mucho trabajo conjunto."
     ] },
+  "luis-vera":        { nombre: "Luis Vera", saludo: "Estimado Luis", tipo: "comunidad",
+    intro: "Luis Vera", sobre: "Luis Vera",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por la confianza y el trabajo compartido entre Centro Médico San Pedro y Clínica Sol Oriente durante este año.",
+      "Juntos acercamos una atención cercana a más familias, y nos alegra mucho seguir haciéndolo de la mano.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos en conjunto."
+    ] },
   // Socios y gerencia
   "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },
   "alfonso-gonzalez": { nombre: "Alfonso González", saludo: "Estimado Alfonso", tipo: "socio" },
