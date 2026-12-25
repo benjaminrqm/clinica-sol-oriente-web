@@ -37,7 +37,7 @@ window.PERSONAS = {
     intro: "Luis Vera", sobre: "Luis Vera",
     mensaje: [
       "En esta Navidad queremos agradecerle por la confianza y el trabajo compartido entre Centro Médico San Pedro y Clínica Sol Oriente durante este año.",
-      "Juntos acercamos una atención cercana a más familias, y nos alegra mucho seguir haciéndolo de la mano.",
+      "Juntos llevamos una atención de calidad a más familias, y nos alegra seguir haciéndolo de la mano.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos en conjunto."
     ] },
   // Socios y gerencia
