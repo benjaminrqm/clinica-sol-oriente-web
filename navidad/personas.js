@@ -54,6 +54,13 @@ window.PERSONAS = {
       "Su trabajo nos recuerda cada día que cuidar la salud es, ante todo, cuidar a las personas.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y mucho éxito en esta nueva etapa que se viene."
     ] },
+  "hernan-perez":     { nombre: "Dr. Hernán Pérez", saludo: "Estimado Dr. Pérez", tipo: "comunidad",
+    intro: "el Dr. Hernán Pérez", sobre: "Dr. Hernán Pérez",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por la vocación y el compromiso con que atiende a cada paciente en Clínica Sol Oriente.",
+      "Gracias por ser parte de este equipo y por ayudarnos a que en Melipilla cada persona se sienta bien cuidada.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos logros."
+    ] },
   // Socios y gerencia
   "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },
   "alfonso-gonzalez": { nombre: "Alfonso González", saludo: "Estimado Alfonso", tipo: "socio" },
