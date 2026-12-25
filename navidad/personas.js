@@ -13,6 +13,8 @@
   sobre: opcional, el nombre corto que va escrito en el sobre (si no, el nombre).
   saludo: cómo empieza la carta. Si no se pone, se usa "Estimado/a + nombre".
   mensaje: opcional. Si se pone, reemplaza el texto del tipo.
+  sup / despedida / firma: opcionales, para cartas personales firmadas por una persona
+    (sup reemplaza "le desea una"; firma reemplaza la firma de la clínica).
 */
 
 window.PERSONAS = {
@@ -88,6 +90,13 @@ window.PERSONAS = {
       "En esta Navidad queremos darte las gracias por todo lo que aportaste a Clínica Sol Oriente este año.",
       "Tus buenas ideas y tus ganas de siempre crecer hacen que el equipo avance contigo, y nos llenan de energía para lo que viene.",
       "Te deseamos una Navidad llena de paz junto a los tuyos, y un 2027 con salud, alegría, muchas metas y más locuras."
+    ] },
+  "javiera":          { nombre: "Javiera", saludo: "Querida Javiera", tipo: "equipo",
+    sup: "te deseo una", despedida: "Te quiero,", firma: "Benjamín",
+    mensaje: [
+      "En esta Navidad quiero darte las gracias de corazón por tu trabajo tan apasionado. Se nota en cada paciente que atiendes y en todo lo que haces por la clínica.",
+      "Gracias también por aguantarme, por tu paciencia y por estar siempre ahí, incluso en los días más locos.",
+      "Espero que el próximo año podamos seguir trabajando de la mano y compartiendo mucho más."
     ] },
   // Socios y gerencia
   "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },

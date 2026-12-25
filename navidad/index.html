@@ -128,6 +128,8 @@
   .firma{margin-top:4.5cqw;display:flex;flex-direction:column;align-items:center;gap:1.8cqw}
   .firma img{width:7cqw;height:7cqw}
   .firma .sc{font-size:2.6cqw}
+  .firma .despedida{font-style:italic;font-size:5cqw;color:var(--tinta)}
+  .firma .quien{font-family:var(--titulo);font-size:6cqw;letter-spacing:.02em;line-height:1.1;margin-bottom:2cqw}
   .firma em{font-style:italic;font-weight:400;font-size:3.5cqw;color:#6a6880}
 
   .otra{position:fixed;z-index:30;left:50%;bottom:max(14px,env(safe-area-inset-bottom));transform:translateX(-50%);
@@ -166,7 +168,7 @@
         <p class="saludo" id="saludo">Estimado/a:</p>
         <div class="cuerpo" id="cuerpo"></div>
         <div class="deseo"><span class="sc">y un próspero</span><b>Año Nuevo 2027</b></div>
-        <div class="firma">
+        <div class="firma" id="firma">
           <img src="isotipo.png" alt="">
           <span class="sc">Clínica Sol Oriente</span>
           <em>Tu salud es nuestra pasión</em>
@@ -184,7 +186,7 @@
 </main>
 <button class="otra sc" id="otraVez" type="button">Volver a abrir</button>
 
-<script src="personas.js?v=20261225h"></script>
+<script src="personas.js?v=20261225i"></script>
 <script>
 (function(){
   var params = new URLSearchParams(location.search);
@@ -215,6 +217,15 @@
   if (!usted) {
     $('pista').textContent = 'Toca el sobre para abrir';
     $('sup').textContent = 'te desea una';
+  }
+  if (p && p.sup) $('sup').textContent = p.sup;
+  if (p && p.firma) {
+    // carta personal: firma con nombre en vez de la clínica
+    document.querySelector('.contenido > .sc:not(.sup2)').style.display = 'none';
+    var f = $('firma'); f.innerHTML = '';
+    if (p.despedida) { var dd = document.createElement('em'); dd.className = 'despedida'; dd.textContent = p.despedida; f.appendChild(dd); }
+    var q = document.createElement('span'); q.className = 'quien'; q.textContent = p.firma; f.appendChild(q);
+    var c = document.createElement('span'); c.className = 'sc'; c.textContent = 'Clínica Sol Oriente'; f.appendChild(c);
   }
   ((p && p.mensaje) || M[tipo] || M.equipo).forEach(function(t){
     var el = document.createElement('p'); el.textContent = t; $('cuerpo').appendChild(el);
