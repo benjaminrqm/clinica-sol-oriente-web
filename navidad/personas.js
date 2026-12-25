@@ -95,7 +95,7 @@ window.PERSONAS = {
     sup: "te deseo una", despedida: "Te quiero,", firma: "Benjamín",
     mensaje: [
       "En esta Navidad quiero darte las gracias de corazón por tu trabajo tan apasionado. Se nota en cada paciente que atiendes y en todo lo que haces por la clínica.",
-      "Gracias también por aguantarme, por tu paciencia y por estar siempre ahí, incluso en los días más locos.",
+      "Gracias también por aguantarme, por tu paciencia y por estar siempre ahí, incluso cuando me pongo Grinch.",
       "Espero que el próximo año podamos seguir trabajando de la mano y compartiendo mucho más."
     ] },
   // Socios y gerencia
