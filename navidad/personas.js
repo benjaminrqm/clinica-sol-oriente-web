@@ -50,8 +50,8 @@ window.PERSONAS = {
   "fernando-atabales": { nombre: "Dr. Fernando Atabales", saludo: "Estimado Dr. Atabales", tipo: "comunidad",
     intro: "el Dr. Fernando Atabales", sobre: "Dr. Fernando Atabales",
     mensaje: [
-      "En esta Navidad queremos agradecerle por la dedicación y el cariño con que acompaña a nuestros pacientes y a sus familias.",
-      "Su compromiso es parte de lo que hace de Clínica Sol Oriente un lugar donde a cada persona se le conoce por su nombre.",
+      "En esta Navidad queremos agradecerle por su experiencia, su cercanía y la confianza que inspira en cada paciente que llega a Clínica Sol Oriente.",
+      "Su trabajo nos recuerda cada día que cuidar la salud es, ante todo, cuidar a las personas.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y mucho éxito en esta nueva etapa que se viene."
     ] },
   // Socios y gerencia

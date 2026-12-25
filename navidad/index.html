@@ -184,7 +184,7 @@
 </main>
 <button class="otra sc" id="otraVez" type="button">Volver a abrir</button>
 
-<script src="personas.js"></script>
+<script src="personas.js?v=20261225b"></script>
 <script>
 (function(){
   var params = new URLSearchParams(location.search);
@@ -193,7 +193,7 @@
   var M = window.MENSAJES;
   var $ = function(id){ return document.getElementById(id); };
 
-  var tipo = p ? p.tipo : 'equipo';
+  var tipo = p ? p.tipo : (clave ? 'comunidad' : 'equipo');
   var usted = tipo === 'comunidad' || tipo === 'socio';
   if (p) {
     var enSobre = p.sobre || p.nombre;
@@ -202,6 +202,11 @@
     if (enSobre.length > 20) $('nombreSobre').style.fontSize = 'clamp(12px,3.6vw,15px)';
     $('saludo').textContent = (p.saludo || ('Estimado/a ' + p.nombre)) + ':';
     document.title = 'Una carta de Navidad para ' + p.nombre + ' · Clínica Sol Oriente';
+  } else if (clave) {
+    // clave que no está en la lista: saludo personal genérico, nunca "todo el equipo"
+    $('nombreIntro').textContent = 'usted';
+    $('nombreSobre').textContent = 'Usted';
+    $('saludo').textContent = 'Estimado/a:';
   } else {
     $('nombreIntro').textContent = 'todo el equipo';
     $('nombreSobre').textContent = 'Equipo Sol Oriente';
