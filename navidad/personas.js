@@ -87,7 +87,7 @@ window.PERSONAS = {
     mensaje: [
       "En esta Navidad queremos darte las gracias por todo lo que aportaste a Clínica Sol Oriente este año.",
       "Tus buenas ideas y tus ganas de siempre crecer hacen que el equipo avance contigo, y nos llenan de energía para lo que viene.",
-      "Te deseamos una Navidad llena de paz junto a los tuyos, y un 2027 con salud, alegría y muchas metas cumplidas."
+      "Te deseamos una Navidad llena de paz junto a los tuyos, y un 2027 con salud, alegría, muchas metas y más locuras."
     ] },
   // Socios y gerencia
   "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },
