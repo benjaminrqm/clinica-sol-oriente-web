@@ -15,6 +15,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<meta http-equiv="Cache-Control" content="no-cache">
 <meta name="theme-color" content="#1B1F5E">
 <link rel="icon" href="isotipo.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -186,9 +187,9 @@
 </main>
 <button class="otra sc" id="otraVez" type="button">Volver a abrir</button>
 
-<script src="personas.js?v=20261225j"></script>
 <script>
-(function(){
+/* La lista se pide siempre fresca, así un cambio de texto se ve al tiro aunque el navegador guarde la página */
+function iniciar(){
   var params = new URLSearchParams(location.search);
   var clave = (params.get('para') || '').toLowerCase().trim();
   var p = (window.PERSONAS || {})[clave];
@@ -301,6 +302,13 @@
   }
   addEventListener('resize', medir);
   medir(); cuadro();
+}
+(function(){
+  var sc = document.createElement('script');
+  sc.src = 'personas.js?t=' + Date.now();
+  sc.onload = iniciar;
+  sc.onerror = iniciar;
+  document.head.appendChild(sc);
 })();
 </script>
 </body>
