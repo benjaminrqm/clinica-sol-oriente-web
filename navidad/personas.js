@@ -61,6 +61,13 @@ window.PERSONAS = {
       "Gracias por ser parte de este equipo y por ayudarnos a que en Melipilla cada persona se sienta bien cuidada.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos logros."
     ] },
+  "luis-felipe-bolbaran": { nombre: "Dr. Luis Felipe Bolbarán", saludo: "Estimado Dr. Bolbarán", tipo: "comunidad",
+    intro: "el Dr. Luis Felipe Bolbarán", sobre: "Dr. Luis Felipe Bolbarán",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por la precisión, la entrega y el profesionalismo que pone en su trabajo cada día.",
+      "Detrás de cada diagnóstico oportuno hay un paciente más tranquilo, y eso también es parte de su aporte a Clínica Sol Oriente.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos cumplidos."
+    ] },
   // Socios y gerencia
   "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },
   "alfonso-gonzalez": { nombre: "Alfonso González", saludo: "Estimado Alfonso", tipo: "socio" },
