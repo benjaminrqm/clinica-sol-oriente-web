@@ -40,6 +40,13 @@ window.PERSONAS = {
       "Juntos llevamos una atención de calidad a más familias, y nos alegra seguir haciéndolo de la mano.",
       "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos proyectos en conjunto."
     ] },
+  "patricio-parraguez": { nombre: "Dr. Patricio Parraguez", saludo: "Estimado Dr. Parraguez", tipo: "comunidad",
+    intro: "el Dr. Patricio Parraguez", sobre: "Dr. Patricio Parraguez",
+    mensaje: [
+      "En esta Navidad queremos agradecerle por la dedicación y el cariño con que acompaña a nuestros pacientes y a sus familias.",
+      "Su compromiso es parte de lo que hace de Clínica Sol Oriente un lugar donde a cada persona se le conoce por su nombre.",
+      "Le deseamos una Navidad llena de paz junto a los suyos, y un 2027 con salud, alegría y muchos desafíos compartidos."
+    ] },
   // Socios y gerencia
   "alexis-gonzalez":  { nombre: "Alexis González",  saludo: "Estimado Alexis",  tipo: "socio" },
   "alfonso-gonzalez": { nombre: "Alfonso González", saludo: "Estimado Alfonso", tipo: "socio" },
